@@ -45,6 +45,8 @@ Long-term memory in AI systems is frequently conflated with appending unlimited 
 - [Evidence Validation & Citation Audit Report](docs/EVIDENCE_VALIDATION_REPORT.md)
 - [Phase 0 Threat Model & Governance Matrix](docs/THREAT_MODEL.md)
 - [Formal Architecture & Invariants Specification](docs/ARCHITECTURE.md)
+- [Continuous Landscape Research (2025–2026) & v0.2.0 Roadmap](docs/CONTINUOUS_LANDSCAPE_RESEARCH_2026.md)
+- [Release Changelog](CHANGELOG.md)
 
 ---
 
