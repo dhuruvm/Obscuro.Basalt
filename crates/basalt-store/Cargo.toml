@@ -1,0 +1,16 @@
+[package]
+name = "basalt-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Bi-temporal canonical memory store with conflict detection, AS OF time-travel, and fsync WAL crash recovery"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

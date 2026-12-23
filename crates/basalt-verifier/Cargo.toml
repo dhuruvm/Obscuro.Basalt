@@ -1,0 +1,19 @@
+[package]
+name = "basalt-verifier"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Three-valued epistemic claim & citation verifier (Supported, Contradicted, Unsupported) with abstention policy"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+basalt-store.workspace = true
+basalt-evidence.workspace = true
+basalt-index.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "basalt-evidence"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Content-addressed WORM evidence vault with SHA-256 verification and per-subject crypto-shredding"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+basalt-crypto.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

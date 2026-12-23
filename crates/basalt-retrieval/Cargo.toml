@@ -1,0 +1,20 @@
+[package]
+name = "basalt-retrieval"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Authorized pre-filtered hybrid retrieval gateway using Reciprocal Rank Fusion (k=60), temporal decay, and context budgeting"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+basalt-store.workspace = true
+basalt-evidence.workspace = true
+basalt-index.workspace = true
+basalt-policy.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

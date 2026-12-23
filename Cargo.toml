@@ -1,0 +1,47 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/basalt-core",
+    "crates/basalt-crypto",
+    "crates/basalt-evidence",
+    "crates/basalt-store",
+    "crates/basalt-index",
+    "crates/basalt-policy",
+    "crates/basalt-retrieval",
+    "crates/basalt-verifier",
+    "crates/basalt-checkpoint",
+    "crates/basalt-eval",
+    "crates/basalt",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.lints.rust]
+unsafe_code = "forbid"
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0" }
+thiserror = "1.0"
+sha2 = "0.10"
+ed25519-dalek = { version = "2.1", features = ["rand_core"] }
+chacha20poly1305 = "0.10"
+rand_core = { version = "0.6", features = ["getrandom"] }
+zeroize = { version = "1.8", features = ["derive"] }
+hex = "0.4"
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.10", features = ["v4", "serde"] }
+
+basalt-core = { path = "crates/basalt-core" }
+basalt-crypto = { path = "crates/basalt-crypto" }
+basalt-evidence = { path = "crates/basalt-evidence" }
+basalt-store = { path = "crates/basalt-store" }
+basalt-index = { path = "crates/basalt-index" }
+basalt-policy = { path = "crates/basalt-policy" }
+basalt-retrieval = { path = "crates/basalt-retrieval" }
+basalt-verifier = { path = "crates/basalt-verifier" }
+basalt-checkpoint = { path = "crates/basalt-checkpoint" }
+basalt = { path = "crates/basalt" }

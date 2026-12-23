@@ -1,0 +1,16 @@
+[package]
+name = "basalt-index"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Physically tenant-partitioned Okapi BM25 + dense cosine vector index with atomic Blue/Green generations"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

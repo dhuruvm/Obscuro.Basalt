@@ -1,0 +1,18 @@
+[package]
+name = "basalt-checkpoint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Native Safetensors binary validator and Ed25519-signed ML checkpoint & LoRA adapter lineage verifier"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+basalt-crypto.workspace = true
+basalt-store.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true

@@ -1,0 +1,18 @@
+[package]
+name = "basalt-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Core schemas, bi-temporal intervals, boundary validation, and RFC 8785 JCS canonicalization for Basalt"
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+sha2.workspace = true
+hex.workspace = true
+chrono.workspace = true
+uuid.workspace = true

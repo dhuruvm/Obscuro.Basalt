@@ -1,0 +1,23 @@
+[package]
+name = "basalt-crypto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Ed25519 signatures, NIST SP 800-88 crypto-shredding AEAD keyring, and RFC 6962 Merkle audit ledger for Basalt"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+sha2.workspace = true
+ed25519-dalek.workspace = true
+chacha20poly1305.workspace = true
+rand_core.workspace = true
+zeroize.workspace = true
+hex.workspace = true
+chrono.workspace = true
+uuid.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "basalt-policy"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Zero-trust write adjudication matrix, tenant/tag ACL, and MINJA/prompt-injection poisoning defense"
+
+[lints]
+workspace = true
+
+[dependencies]
+basalt-core.workspace = true
+basalt-crypto.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+chrono.workspace = true
