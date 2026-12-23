@@ -1,6 +1,9 @@
-# Basalt
+# Basalt (`v0.1.0 — "Columnar"`)
 
 **Evidence-Validated Rust Memory Integrity Plane for Long-Lived AI Assistants, Autonomous Agents, RAG Systems, and ML Training Pipelines.**
+
+- **Current Version:** `0.1.0` — Codename **"Columnar"** ([CHANGELOG.md](CHANGELOG.md))
+- **Safety Profile:** `#![forbid(unsafe_code)]` across all 11 workspace crates
 
 > **Safety Boundary:** Every crate in the Basalt workspace enforces `#![forbid(unsafe_code)]` and `[workspace.lints.rust] unsafe_code = "forbid"`, with zero C/C++ FFI dependencies in its core control plane.
 

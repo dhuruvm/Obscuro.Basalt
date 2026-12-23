@@ -40,6 +40,12 @@ pub use basalt_retrieval as retrieval;
 pub use basalt_store as store;
 pub use basalt_verifier as verifier;
 
+/// Semantic version of the `basalt` workspace crate.
+pub const VERSION: &str = env!("CARGO_PKG_VERSION");
+
+/// Geological release codename for the `0.1.x` series (*Columnar Basalt* — interlocking hexagonal pillars).
+pub const RELEASE_CODENAME: &str = "Columnar";
+
 use basalt_core::{
     BiTemporalInterval, CandidateWrite, CoreError, EvidenceId, MemoryRecord, MemoryStatus,
     Principal, RecordId, SubjectId, TenantId,
